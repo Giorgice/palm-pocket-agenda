@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palm Pocket Agenda</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+<meta name="theme-color" content="#b7d18b">
+</head>
+<body>
+
+<div class="palm">
+
+<h1>Palm Pocket Agenda</h1>
+
+<div class="menu">
+<button onclick="showSection('agenda')">Agenda</button>
+<button onclick="showSection('todo')">ToDo</button>
+<button onclick="showSection('notes')">Note</button>
+<button onclick="showSection('contacts')">Contatti</button>
+</div>
+
+<div id="agenda">
+<h2>Agenda</h2>
+<textarea id="agendaText"></textarea>
+</div>
+
+<div id="todo" class="hidden">
+<h2>To Do</h2>
+<textarea id="todoText"></textarea>
+</div>
+
+<div id="notes" class="hidden">
+<h2>Note</h2>
+<textarea id="notesText"></textarea>
+</div>
+
+<div id="contacts" class="hidden">
+<h2>Contatti</h2>
+<textarea id="contactsText"></textarea>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
