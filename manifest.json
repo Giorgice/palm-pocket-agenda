@@ -1,0 +1,9 @@
+{
+  "name": "Palm Pocket Agenda",
+  "short_name": "PalmAgenda",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#b7d18b",
+  "theme_color": "#b7d18b",
+  "icons": []
+}
